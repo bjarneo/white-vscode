@@ -1,0 +1,23 @@
+{
+  "name": "white-theme",
+  "displayName": "White",
+  "description": "A monochromatic light theme with luminance-based hierarchy",
+  "version": "0.0.1",
+  "publisher": "bjarneo",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "White",
+        "uiTheme": "vs",
+        "path": "./themes/white-color-theme.json"
+      }
+    ]
+  }
+}
